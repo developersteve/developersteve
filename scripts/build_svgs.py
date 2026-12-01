@@ -35,11 +35,12 @@ W = 840  # GitHub's profile README column is ~830px; everything scales down from
 
 # Same roles as TYPED_ROLES on the site, lightly tidied.
 ROLES = [
+    "a Board Director",
     "a Co-CEO",
     "a CTO",
-    "a Company Director",
-    "a CIO",
     "a Co-Founder",
+    "a Ruralite",
+    "a Maker",
     "a Mentor",
     "a Teacher",
     "a Public Speaker",
@@ -48,33 +49,28 @@ ROLES = [
     "an Author",
     "a Blogger",
     "an Event Organiser",
-    "a Streamer",
-    "an IoT-ist",
-    "a Maker",
-    "a 3D Printer Enthusiast",
     "an Open Source Contributor",
-    "a Ruralite",
 ]
 
 STATS = [
-    ("30", "+", "Years", "Developer"),
+    ("30", "+", "Years", "In Technology"),
     ("10", "+", "Years", "Developer Relations"),
-    ("10", "+", "Years", "Data Analyst"),
+    ("100", "%", "Off-grid", "Home & Office"),
     ("291", "", "Conference", "Talks Worldwide"),
     ("600", "+", "Articles", "Blogs & Tutorials"),
 ]
 
 # Same titles as the site's Titles grid. A title with no url is still under wraps.
 TITLES = [
-    ("stealth-startup", "Co-CEO / CTO", "Stealth Startup", "Something new. Under wraps for now.", None),
     ("clermont-digital", "Technical Director", "Clermont Digital", "Digital agency. Built in Clermont.", "clermontdigital.com.au"),
-    ("chrrup", "Director", "CHRRUP", "Rural business & community support", "chrrup.org.au"),
+    ("chrrup", "Director", "CHRRUP", "Independent regional enabler", "chrrup.org.au"),
+    ("feedfinda", "Co-Founder", "FeedFinda", "Map-based hay & feed marketplace", "feedfinda.com.au"),
+    ("plotplan", "Co-Founder", "PlotPlan.land", "Property layout on satellite imagery", "plotplan.land"),
+    ("stealth-startup", "Co-CEO / CTO", "Stealth Startup", "Something new. Under wraps for now.", None),
+    ("muster-learn", "Teacher", "Muster Learn", "Free short courses on your phone", "learn.muster.life"),
     ("mysteryos", "Creator", "MysteryOS", "Puzzle-survival game, Steam & mobile", "mysteryos.app"),
     ("settlesound", "Creator", "Settle Sound", "Binaural beats & calm tones app", "settlesound.com"),
-    ("plotplan", "Co-Founder", "PlotPlan.land", "Property layout on satellite imagery", "plotplan.land"),
-    ("feedfinda", "Co-Founder", "FeedFinda", "Map-based hay & feed marketplace", "feedfinda.com.au"),
     ("stealth-podcast", "Co-Founder", "Stealth Podcast", "A new show. Still in stealth.", None),
-    ("muster-learn", "Teacher", "Muster Learn", "Free short courses on your phone", "learn.muster.life"),
 ]
 
 WORKED_WITH = [
